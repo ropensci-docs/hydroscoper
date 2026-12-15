@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "978f22983abafba2c4242966894ecc0a3f95cba6",
+    "author": "Konstantinos Vantas <kon.vantas@gmail.com>",
+    "time": "2026-12-15T09:17:05Z",
+    "files": 1,
+    "merge": false,
+    "message": "Fix badge formatting in README.Rmd"
+  },
+  "repo": "https://github.com/ropensci/hydroscoper",
+  "pkg": "hydroscoper",
+  "time": "2026-12-15T10:37:49Z"
+}
